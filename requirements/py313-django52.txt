@@ -186,9 +186,9 @@ charset-normalizer==3.5.3 \
     --hash=sha256:fcb17f1d40c38912a2cdb56ea47aadac3527cd0b06fe24f3a0c4896febbea063 \
     --hash=sha256:fd0341b9dea133d187d7c5a2cd7e21ae6449a7b68ea8c2454f9cf77def11ec1b
     # via requests
-django==5.2.19 \
-    --hash=sha256:5965d974a5218a2b68a11dd1276434707f23886525c23f0598eccedaf4f4ca00 \
-    --hash=sha256:ad03d8abc51dbff95ebf34b27123cf0c26a3b62db7ba0cd520783686362533d1
+django==5.2.20 \
+    --hash=sha256:37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57 \
+    --hash=sha256:3b06f7a4843dea6bc14e33daf2044a40dc6df8c2105765ea03a29c64b61be0e0
     # via
     #   -r requirements/runtime.in
     #   django-appconf
