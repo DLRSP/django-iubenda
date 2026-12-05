@@ -207,9 +207,9 @@ django-modeltranslation==0.19.17 \
     --hash=sha256:13bd9cab4e4aed0bef5624c17a7da2ac8c5538f0650adbd89ce8c878cbef02fd \
     --hash=sha256:fda198c08b4ede0c2fd09b795ab420a04c7b5a868315fdf4aade0d0a526c269f
     # via -r requirements/runtime.in
-django-requests-api==0.6.18 \
-    --hash=sha256:c9fffca99c4e8bba0e5f0f1a7bd6905fbe3e8e36106d8d528958f5ddcb7247d5 \
-    --hash=sha256:ed0c3cd4472d3aeef2e4b9bcb04f239b5ef0d7ef1f22b385a50910d7c4e275ac
+django-requests-api==0.6.19 \
+    --hash=sha256:5342c5b10d96e0f60c5ff06844f54518d3e16d54f4013628cf3b888afc237b7a \
+    --hash=sha256:7fa2a18c6db7520bedc607a66fd642b738c377de7a778d7082bc24a217f2a0e9
     # via -r requirements/runtime.in
 idna==3.21 \
     --hash=sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb \
