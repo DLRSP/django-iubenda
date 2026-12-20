@@ -9,6 +9,7 @@ include LICENSE
 include CODEOWNERS
 
 recursive-include requirements *.in *.txt
+recursive-include news *.rst
 recursive-include src *.py *.html *.css *.js *.po *.mo *.gif *.png *.json
 recursive-include tests *.py *.json *.html
 recursive-exclude docs *
